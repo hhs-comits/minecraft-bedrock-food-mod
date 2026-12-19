@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Food Mod - Burger Stand (RP)",
+    "description": "Models, textures, and names for the Burger Stand and custom fast-food items.",
+    "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01b201",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Food Mod Resource Pack Assets",
+      "type": "resources",
+      "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01b202",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01a101",
+      "version": [1, 0, 0]
+    }
+  ]
+}

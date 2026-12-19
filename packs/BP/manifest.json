@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Food Mod - Burger Stand (BP)",
+    "description": "Adds a placeable Burger Stand crafting stall plus Burgers, Cheeseburgers, Fries, and Soda for Minecraft Bedrock Edition.",
+    "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01a101",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Food Mod Behavior Pack Data",
+      "type": "data",
+      "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01a102",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4e8c6a10-2b3f-4c91-9a12-7d5e8f01b201",
+      "version": [1, 0, 0]
+    }
+  ]
+}

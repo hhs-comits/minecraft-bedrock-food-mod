@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "foodmod:cheeseburger_recipe"
+    },
+    "tags": ["burger_stand", "crafting_table"],
+    "ingredients": [
+      {
+        "item": "foodmod:burger"
+      },
+      {
+        "item": "minecraft:milk_bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "foodmod:burger"
+      }
+    ],
+    "result": {
+      "item": "foodmod:cheeseburger",
+      "count": 1
+    }
+  }
+}

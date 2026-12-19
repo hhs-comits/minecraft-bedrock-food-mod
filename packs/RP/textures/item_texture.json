@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "foodmod",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "foodmod_burger": {
+      "textures": "textures/items/burger"
+    },
+    "foodmod_cheeseburger": {
+      "textures": "textures/items/cheeseburger"
+    },
+    "foodmod_fries": {
+      "textures": "textures/items/fries"
+    },
+    "foodmod_soda": {
+      "textures": "textures/items/soda"
+    }
+  }
+}
